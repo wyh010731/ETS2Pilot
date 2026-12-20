@@ -1,0 +1,48 @@
+data/extracted/
+data/reference/
+output/
+/map/*.sqlite*
+/map/*.json
+/map/boundary-report/
+/log/
+node_modules/
+__pycache__/
+.runtime/
+.venv/
+
+# Local editor settings and temporary files
+/.vscode/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.py[cod]
+*.tmp
+*.bak
+
+# Native build products
+*.exe
+*.dll
+*.pdb
+*.obj
+*.o
+*.lib
+*.exp
+
+# Game archives and recording media
+*.scs
+*.zip
+*.7z
+*.mp4
+*.avi
+
+# Credentials and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# External source checkouts, fetched separately
+/third_party/ets2la-plugin/
+/third_party/ets2la-plugin-162/
+/third_party/minhook/

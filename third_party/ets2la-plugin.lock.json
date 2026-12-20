@@ -1,0 +1,10 @@
+{
+  "repository": "https://github.com/ETS2LA/plugin.git",
+  "commit": "8a78f1509445278ce4448ae150c75121becd1383",
+  "gameVersion": "1.62.x",
+  "license": "MIT; see ets2la-plugin/LICENSE.md and dependency licenses",
+  "fmtCommit": "9ff9c695db8aeadf70eb26498a0e1cdceeeb849a",
+  "sourceModified": false,
+  "adapterBuild": "tools/perception/build.py",
+  "note": "Build adaptations are generated in .runtime/perception-build; retain upstream attribution."
+}

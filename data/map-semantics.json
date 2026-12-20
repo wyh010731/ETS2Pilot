@@ -1,0 +1,16 @@
+{
+  "06dd08e12c630030:marking-outline:0": {
+    "role": "physical_boundary",
+    "collision": true,
+    "crossable": false,
+    "evidence": "user_game_observation",
+    "note": "匝道分界，用户确认有碰撞；不是由标线材质推断"
+  },
+  "06dd08e1a2e30093:right_template:2:line:45000": {
+    "role": "lane_marking",
+    "collision": false,
+    "crossable": true,
+    "evidence": "user_game_observation",
+    "note": "用户确认可跨越；不代表所有同材质标线均允许换道"
+  }
+}
